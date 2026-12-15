@@ -338,6 +338,7 @@ sysctl_optimizations() {
         -e '/net.ipv4.tcp_mtu_probe_floor/d' \
         -e '/net.core.netdev_budget/d' \
         -e '/net.ipv4.tcp_no_metrics_save/d' \
+        -e '/net.mptcp.enabled/d' \
         -e '/^#/d' \
         -e '/^$/d' \
         "$SYS_PATH"
@@ -544,6 +545,7 @@ net.ipv4.tcp_mtu_probe_floor = 1024
 net.core.netdev_budget = 600
 net.core.netdev_budget_usecs = 8000
 net.ipv4.tcp_no_metrics_save = 1
+net.mptcp.enabled = 0
 ################################################################
 ################################################################
 
